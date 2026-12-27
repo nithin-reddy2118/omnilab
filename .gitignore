@@ -1,8 +1,25 @@
+# Dependencies
 node_modules/
-build/
+
+# Build output
 dist/
-coverage/
-.DS_Store
-*.log
-.env*
+server.js
+
+# Caches
+.cache/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
 !.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
